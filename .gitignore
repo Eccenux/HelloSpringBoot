@@ -1,0 +1,21 @@
+# starter kit by SBoot
+HELP.md
+
+# build
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# mol/custom
+/__setup_env.bat
+*.priv
+*.priv.*
+
+### IntelliJ IDEA ###
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+nb-configuration.xml

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"
+	  xmlns="http://www.w3.org/1999/xhtml"
+	  xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>HELLO ThymeLeaf</title>
+</head>
+<body>
+	<p th:text="${userName}">Default</p>
+	<ul>
+		<li th:each="item : ${items}" th:text="${item}"></li>
+	</ul>
+	<a class="button button-primary" th:href="@{/}">
+		Home
+	</a>
+</body>
+</html>

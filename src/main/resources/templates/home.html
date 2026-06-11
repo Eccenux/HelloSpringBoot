@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"
+	  xmlns="http://www.w3.org/1999/xhtml"
+	  xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="stylesheet" th:href="@{/css/main.css}" />
+	<title>HELLO Spring</title>
+</head>
+<body>
+	<main class="page">
+		<div class="header">
+			<h1>Welcome to HELLO Spring</h1>
+
+			<p class="lead">
+				Lorem ipsum dolor, dolor, dolor.
+			</p>
+		</div>
+
+		<div class="content">
+			<ul>
+				<li>Version: <span th:text="${version}"></span></li>
+				<li>Build time: <span th:text="${buildTime}"></span></li>
+			</ul>
+
+			<div class="actions">
+				<a class="button button-primary" th:href="@{/}">
+					Ciricle back
+				</a>
+
+				<a class="button button-secondary" th:href="@{/hello}">
+					HELLO ThymeLeaf
+				</a>
+			</div>
+
+			<div class="footer">
+				<span>©</span>
+				<span th:text="${#dates.year(#dates.createNow())}">2026</span>
+				<span title="Author: Maciej Nux, CC-0">Maciej Nux</span>
+			</div>
+		</div>
+	</main>
+</body>
+</html>
